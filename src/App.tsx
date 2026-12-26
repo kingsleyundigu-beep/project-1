@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Search, Plus, Sparkles, LayoutTemplate, FolderOpen, Shapes, Image, Type, Settings, Bell, ChevronDown, ArrowUpRight, MoreHorizontal, Church, BriefcaseBusiness, PartyPopper, GraduationCap, Megaphone, Heart, Clock3, WandSparkles, FileImage, Crown, Menu, X } from 'lucide-react';
+import { Search, Plus, Sparkles, LayoutTemplate, FolderOpen, Shapes, Image, Type, Settings, Bell, ChevronDown, ArrowUpRight, MoreHorizontal, Church, BriefcaseBusiness, PartyPopper, GraduationCap, Megaphone, Heart, Clock3, WandSparkles, Crown, Menu, X } from 'lucide-react';
 
 type Design = { title: string; category: string; updated: string; tone: string; icon: typeof Church; };
 const designs: Design[] = [
